@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Influence Design | High-Impact Branding Agency</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lexend:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#4ae176",
+                        "surface-container-highest": "#39323d",
+                        "on-error": "#690005",
+                        "surface-container-lowest": "#110c15",
+                        "on-background": "#eadfed",
+                        "on-tertiary": "#432c00",
+                        "surface-container": "#231e27",
+                        "on-surface-variant": "#cfc2d6",
+                        "on-primary-container": "#400071",
+                        "primary-container": "#b76dff",
+                        "on-error-container": "#ffdad6",
+                        "surface-bright": "#3d3741",
+                        "on-primary": "#490080",
+                        "on-primary-fixed-variant": "#6900b3",
+                        "primary-fixed": "#f0dbff",
+                        "on-secondary-fixed-variant": "#005321",
+                        "error-container": "#93000a",
+                        "secondary-fixed": "#6bff8f",
+                        "tertiary-container": "#bd871a",
+                        "surface-container-high": "#2e2832",
+                        "on-secondary-fixed": "#002109",
+                        "inverse-on-surface": "#342e38",
+                        "surface-container-low": "#1f1a23",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed": "#ffdead",
+                        "on-tertiary-container": "#3a2600",
+                        "surface-dim": "#16111b",
+                        "secondary-fixed-dim": "#4ae176",
+                        "surface-variant": "#39323d",
+                        "on-primary-fixed": "#2c0051",
+                        "inverse-surface": "#eadfed",
+                        "on-tertiary-fixed": "#281900",
+                        "on-tertiary-fixed-variant": "#604100",
+                        "on-secondary-container": "#004119",
+                        "tertiary": "#fabc4e",
+                        "background": "#16111b",
+                        "secondary-container": "#00b954",
+                        "on-surface": "#eadfed",
+                        "primary-fixed-dim": "#ddb7ff",
+                        "surface": "#16111b",
+                        "surface-tint": "#ddb7ff",
+                        "outline": "#988d9f",
+                        "inverse-primary": "#842bd2",
+                        "primary": "#ddb7ff",
+                        "on-secondary": "#003915",
+                        "tertiary-fixed-dim": "#fabc4e",
+                        "outline-variant": "#4d4354"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "24px",
+                        "container-max": "1440px",
+                        "margin-desktop": "80px",
+                        "element-gap": "24px",
+                        "gutter": "32px",
+                        "section-gap": "160px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Lexend"],
+                        "headline-md": ["Lexend"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Lexend"],
+                        "headline-lg": ["Lexend"],
+                        "label-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: linear-gradient(145deg, rgba(26,26,26,0.8) 0%, rgba(10,10,10,0.9) 100%);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 20px rgba(221, 183, 255, 0.15);
+            transform: scale(1.02);
+        }
+        /* Hide scrollbar for clean horizontal scrolls */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-lg antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-white/10 shadow-none transition-all duration-300" id="navbar">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-20">
+<!-- Brand -->
+<a class="font-display-lg text-headline-md tracking-tighter text-on-surface hover:text-primary transition-colors duration-200" href="#">
+                Influence Design
+            </a>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-gutter font-label-lg text-label-lg">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#portafolio">Portafolio</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#precios">Precios</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#contacto">Contacto</a>
+</div>
+<!-- CTA -->
+<a class="hidden md:inline-flex items-center justify-center px-6 py-3 bg-primary text-on-primary font-label-lg text-label-lg rounded-DEFAULT hover:bg-primary-container glow-hover transition-all duration-200" href="#contacto">
+                Cotiza tu proyecto
+            </a>
+<!-- Mobile Menu Toggle -->
+<button aria-label="Toggle Menu" class="md:hidden text-on-surface p-2" id="mobile-menu-btn">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+<!-- Mobile Nav (Hidden by default) -->
+<div class="hidden md:hidden absolute top-20 left-0 w-full bg-surface-container-high border-b border-white/10 shadow-xl" id="mobile-menu">
+<div class="flex flex-col p-margin-mobile gap-4 font-label-lg text-label-lg">
+<a class="text-on-surface-variant font-medium py-2 border-b border-white/5" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant font-medium py-2 border-b border-white/5" href="#portafolio">Portafolio</a>
+<a class="text-on-surface-variant font-medium py-2 border-b border-white/5" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant font-medium py-2 border-b border-white/5" href="#precios">Precios</a>
+<a class="text-on-surface-variant font-medium py-2" href="#contacto">Contacto</a>
+<a class="mt-4 text-center px-6 py-3 bg-primary text-on-primary rounded-DEFAULT w-full" href="#contacto">Cotiza tu proyecto</a>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center opacity-40" data-alt="A dark, moody abstract motion graphic featuring sleek, high-fidelity geometric glassmorphism shapes floating in a deep black void. Neon purple and subtle green light reflections bounce off the surfaces. The scene is cinematic, luxurious, and highly technological, perfect for a high-end design agency background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAU902_QOKDrd_wZIfQLkxnDECNwqAWHbhn6zN7gxCOuvKoZlB4k0Xl9Gj0KYdPUI9obnr0_dEbAxUsR2sW5LDfHXuY5hJ0_868HbEi6xujd3OdGO3KC-FUE0cjqmF5bGYk5Sz_xP1BCUn8IGvIsMrQoRQkgOdC7-3rHKz5nydx46WnSSn2t4OkSlU9p4NcsFA0RSwCv1anAvi3qU6tJQudI0XksrgaTlZcQopsYU_Fx-yokI8LEzo8NW58bq9UedRoqUGm73zEurA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center flex flex-col items-center">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface max-w-4xl mb-6">
+                    Transformamos ideas en <span class="text-primary">marcas de alto impacto</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-10">
+                    Estrategia, diseño y tecnología para empresas que buscan liderar su sector. Creamos experiencias digitales memorables con un enfoque implacable en los resultados.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+<a class="inline-flex items-center justify-center px-8 py-4 bg-primary text-on-primary font-label-lg text-label-lg rounded-DEFAULT glow-hover transition-all duration-200" href="#contacto">
+                        Cotiza tu proyecto
+                    </a>
+<a class="inline-flex items-center justify-center px-8 py-4 bg-transparent border border-outline text-on-surface font-label-lg text-label-lg rounded-DEFAULT hover:bg-surface-container hover:border-outline-variant transition-colors duration-200" href="#portafolio">
+                        Ver portafolio
+                    </a>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-gap relative" id="servicios">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest block mb-2">Expertise</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Servicios Especializados</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Service 1 -->
+<div class="glass-card p-8 rounded-xl hover:border-primary/50 transition-colors duration-300 flex flex-col items-start group">
+<div class="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors duration-300">
+<span class="material-symbols-outlined text-primary text-3xl">brush</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Branding</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Identidad visual estratégica que comunica el valor real de tu negocio y conecta emocionalmente con tu audiencia ideal.</p>
+</div>
+<!-- Service 2 -->
+<div class="glass-card p-8 rounded-xl hover:border-secondary/50 transition-colors duration-300 flex flex-col items-start group">
+<div class="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center mb-6 group-hover:bg-secondary/10 transition-colors duration-300">
+<span class="material-symbols-outlined text-secondary text-3xl">devices</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Web Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Plataformas digitales de alto rendimiento, optimizadas para conversión y diseñadas con los más altos estándares visuales.</p>
+</div>
+<!-- Service 3 -->
+<div class="glass-card p-8 rounded-xl hover:border-primary/50 transition-colors duration-300 flex flex-col items-start group">
+<div class="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors duration-300">
+<span class="material-symbols-outlined text-primary text-3xl">campaign</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Advertising</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Campañas creativas basadas en datos que capturan la atención, generan engagement y escalan tu retorno de inversión.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-section-gap relative bg-surface-container-low border-t border-white/5">
+<div class="max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<span class="inline-block px-4 py-1 bg-error/10 text-error border border-error/20 font-label-sm text-label-sm rounded-full mb-6 uppercase tracking-wider">
+                    Cupos limitados este mes
+                </span>
+<h2 class="font-display-lg-mobile md:font-headline-lg text-display-lg-mobile md:text-headline-lg text-on-surface mb-6">
+                    ¿Listo para elevar tu marca?
+                </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">
+                    Déjanos tus datos y un especialista se pondrá en contacto contigo en menos de 24 horas para discutir tu proyecto.
+                </p>
+<form class="glass-card p-8 rounded-xl text-left space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2">Nombre completo</label>
+<input class="w-full bg-surface-dim border-b border-outline-variant focus:border-primary text-on-surface font-body-md px-0 py-3 bg-transparent border-t-0 border-l-0 border-r-0 focus:ring-0 transition-colors" placeholder="Tu nombre" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2">Email profesional</label>
+<input class="w-full bg-surface-dim border-b border-outline-variant focus:border-primary text-on-surface font-body-md px-0 py-3 bg-transparent border-t-0 border-l-0 border-r-0 focus:ring-0 transition-colors" placeholder="hola@empresa.com" type="email"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2">Tipo de proyecto</label>
+<select class="w-full bg-surface-dim border-b border-outline-variant focus:border-primary text-on-surface font-body-md px-0 py-3 bg-transparent border-t-0 border-l-0 border-r-0 focus:ring-0 transition-colors">
+<option class="bg-surface-container" disabled="" selected="" value="">Selecciona una opción</option>
+<option class="bg-surface-container" value="branding">Branding Completo</option>
+<option class="bg-surface-container" value="web">Diseño Web</option>
+<option class="bg-surface-container" value="marketing">Marketing Digital</option>
+</select>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary font-label-lg text-label-lg rounded-DEFAULT glow-hover transition-all mt-4" type="button">
+                        Solicitar Consulta Gratuita
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-white/10 w-full py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="md:col-span-1 flex flex-col items-start opacity-80 hover:opacity-100 transition-opacity">
+<span class="font-display-lg text-headline-lg text-on-surface mb-4">Influence Design</span>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                    Agencia boutique de diseño y estrategia digital.
+                </p>
+<div class="flex gap-4">
+<!-- Social placeholders -->
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">language</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-3 font-body-md text-body-md">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-2">Navegación</h4>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#portafolio">Portafolio</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#precios">Precios</a>
+</div>
+<div class="flex flex-col gap-3 font-body-md text-body-md">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-2">Legal</h4>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Privacidad</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Términos</a>
+</div>
+<div class="flex flex-col gap-3 font-body-md text-body-md">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-2">Contacto</h4>
+<span class="text-on-surface-variant">hola@influencedesign.com</span>
+<span class="text-on-surface-variant">+34 900 123 456</span>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-16 pt-8 border-t border-white/5 flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">
+                © 2024 Influence Design. All rights reserved.
+            </span>
+</div>
+</footer>
+<script>
+        // Simple mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Sticky nav background transition
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+                nav.classList.replace('bg-surface/80', 'bg-surface/95');
+            } else {
+                nav.classList.remove('shadow-lg');
+                nav.classList.replace('bg-surface/95', 'bg-surface/80');
+            }
+        });
+    </script>
+</body></html>
